@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather Application</h1>
+
+        <!-- Search Section -->
+        <div class="search-section">
+
+    <input
+    type="text"
+    id="cityInput"
+    list="cities"
+    placeholder="Enter city name">
+
+<datalist id="cities">
+    <option value="Mumbai">
+    <option value="Delhi">
+    <option value="Bengaluru">
+    <option value="Chennai">
+    <option value="Kolkata">
+    <option value="Hyderabad">
+    <option value="Pune">
+    <option value="Ahmedabad">
+    <option value="Jaipur">
+    <option value="Lucknow">
+    <option value="London">
+    <option value="New York">
+    <option value="Tokyo">
+    <option value="Paris">
+</datalist>
+    <button id="searchBtn">
+        Search
+    </button>
+
+    <button id="locationBtn">
+        📍
+    </button>
+
+</div>
+
+        <!-- Temperature Unit -->
+        <div class="unit-toggle">
+
+            <button id="celsiusBtn" class="active">
+                °C
+            </button>
+
+            <button id="fahrenheitBtn">
+                °F
+            </button>
+
+        </div>
+
+        <!-- Loading -->
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+
+        <!-- Error -->
+        <div id="errorMessage" class="hidden">
+
+        </div>
+
+        <!-- Current Weather -->
+        <div id="weatherCard" class="weather-card">
+
+            <h2 id="cityName">Search a City</h2>
+
+
+            <img
+                id="weatherIcon"
+                src="https://openweathermap.org/img/wn/01d@2x.png"
+                alt="Weather Icon">
+
+            <h1 id="temperature">
+                --
+            </h1>
+
+            <p id="condition">Weather information will appear here.</p>
+
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <h3>Humidity</h3>
+                    <p id="humidity">--</p>
+                </div>
+
+                <div class="detail">
+                    <h3>Wind</h3>
+                    <p id="wind">--</p>
+                </div>
+
+                <div class="detail">
+                    <h3>Pressure</h3>
+                    <p id="pressure">--</p>
+                </div>
+
+                <div class="detail">
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Forecast -->
+        <h2 class="forecast-title">
+            5-Day Forecast
+        </h2>
+
+        <div id="forecastContainer">
+        </div>
+
+        <!-- Favorite Cities -->
+        <div class="favorites">
+
+            <h2>Favorite Cities</h2>
+
+            <button id="addFavoriteBtn">
+                ⭐ Add Current City
+            </button>
+
+            <ul id="favoriteList"></ul>
+
+        </div>
+<footer>
+    <p>Weather Application | Developed by Nidhi Mishra</p>
+</footer>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
